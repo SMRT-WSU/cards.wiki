@@ -14,3 +14,4 @@
 
 ## Actual Releases:
 * **[v1.1](https://github.com/SMRT-WSU/cards/releases/tag/v1.1)** - 19/09/2019
+* **[v2.1.5](https://github.com/SMRT-WSU/cards/releases/tag/v2.1.5)** - 21/09/2019
